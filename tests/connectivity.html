@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>ES Trainers AI: Apps Script connectivity check (manual)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<style>body{font:15px/1.5 system-ui,sans-serif;max-width:760px;margin:24px auto;padding:0 16px}code,pre{background:#f1f3f9;border-radius:6px;padding:2px 6px}pre{padding:12px;overflow:auto;white-space:pre-wrap}.ok{color:#0a7d33}.bad{color:#b3261e}button{font:inherit;padding:8px 14px;margin:4px 6px 4px 0}input{font:inherit;width:100%;padding:8px;box-sizing:border-box}</style></head>
+<body>
+<h1>Apps Script connectivity check</h1>
+<p><b>Manual test for the owner. Not part of the chatbot and never published.</b> It answers one question: can a page served from <em>this</em> origin (for example <code>http://localhost:8080</code>, GitHub Pages or estrainers.in) send a request to the ES Trainers AI Apps Script web app and <em>read the JSON answer</em>? Nothing in the repository proves this: it has to be run in a real browser against a real deployment.</p>
+<ol><li>Deploy <code>aifiredata.gs</code> + <code>ai-backend.gs</code> in a SEPARATE Apps Script project (see SETUP.md).</li>
+<li>Serve this folder (<code>python3 -m http.server 8080</code>), open <code>http://localhost:8080/tests/connectivity.html</code>, paste the <code>/exec</code> URL and press the buttons.</li></ol>
+<label for="u">Web app URL (ends with /exec)</label><input id="u" placeholder="https://script.google.com/macros/s/…/exec" autocomplete="off">
+<p><button id="b1">1. GET health</button><button id="b2">2. GET listTournaments</button><button id="b3">3. POST getTournament (text/plain)</button><button id="b4">4. POST checkTeamRegistration</button></p>
+<pre id="out">Results appear here.</pre>
+<p><b>How to read it.</b> A JSON body means the browser may read Apps Script answers from this origin. "TypeError: Failed to fetch" with a CORS message in the console means the response was blocked: the standalone-page architecture does not work from this origin and a supported fallback is needed (see KNOWN-LIMITATIONS.md). Step 4 answers <code>{"ok":false,"code":"disabled"}</code> until <code>AI_TEAM_LOOKUP_ENABLED</code> is set: that is a success for this test (the body was readable).</p>
+<script>
+const out=document.getElementById("out"),url=()=>document.getElementById("u").value.trim();
+const show=(t,ok)=>{out.className=ok?"ok":"bad";out.textContent=t};
+async function run(name,fn){try{const r=await fn();const txt=await r.text();let j;try{j=JSON.parse(txt)}catch{}show(name+"\nHTTP "+r.status+" "+r.type+"\nreadable JSON: "+(j?"YES":"NO")+"\n\n"+txt.slice(0,1500),!!j)}catch(e){show(name+"\nFAILED: "+e.message+"\n(open the browser console: a CORS error means the answer was not readable from this origin)",false)}}
+b1.onclick=()=>run("GET ?op=health",()=>fetch(url()+"?op=health",{redirect:"follow",credentials:"omit",cache:"no-store"}));
+b2.onclick=()=>run("GET ?op=listTournaments",()=>fetch(url()+"?op=listTournaments",{redirect:"follow",credentials:"omit",cache:"no-store"}));
+b3.onclick=()=>run("POST getTournament",()=>fetch(url(),{method:"POST",redirect:"follow",credentials:"omit",cache:"no-store",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({op:"getTournament",tournamentId:"replace-with-a-real-id"})}));
+b4.onclick=()=>run("POST checkTeamRegistration",()=>fetch(url(),{method:"POST",redirect:"follow",credentials:"omit",cache:"no-store",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({op:"checkTeamRegistration",tournamentId:"replace-with-a-real-id",teamName:"Test Team"})}));
+</script></body></html>
