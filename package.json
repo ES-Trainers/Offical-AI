@@ -1,0 +1,8 @@
+{
+  "name": "es-trainers-ai",
+  "version": "0.4.0",
+  "private": true,
+  "description": "ES Trainers AI: local development copy (not deployed).",
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "devDependencies": { "jsdom": "^24.1.3" }
+}

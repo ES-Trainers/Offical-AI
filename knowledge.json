@@ -1,0 +1,1294 @@
+{
+ "schema": 2,
+ "reviewed": "2026-12-12",
+ "readme": "SINGLE SOURCE OF TRUTH for everything the assistant may state. The page loads this file at runtime (no build step). Edit only this file; tests check its structure. Placeholders: {EMAIL} {WA} {SITE} {IG} {IGH} (organization) and the per-template variables listed in each template.",
+ "organization": {
+  "name": "ES Trainers",
+  "website": "https://estrainers.in/",
+  "email": "esportstraning@gmail.com",
+  "whatsapp": "https://chat.whatsapp.com/LsbpYeU4OJ5CWVYsqDN5Es",
+  "instagram": "https://www.instagram.com/es_trainers/",
+  "instagramHandle": "@es_trainers",
+  "secondaryContactName": "Salik",
+  "owner": null,
+  "founder": null,
+  "managers": null,
+  "note": "No official page names an owner, founder or manager (checked 2026-11-26). The Contact page lists a secondary contact named Salik; his personal phone and email are deliberately not stored here."
+ },
+ "fixed": {
+  "OFFTOPIC": {
+   "en": "I can only help with ES Trainers: tournaments, registration, payments, refunds, rules and support. I can't answer that one. Is there anything about ES Trainers I can help with?",
+   "hinglish": "Main sirf ES Trainers ke baare mein madad kar sakta hoon: tournaments, registration, payments, refunds, rules aur support. Is sawal ka jawab main nahi de sakta. ES Trainers se juda koi sawal hai?",
+   "hi": "मैं केवल ES Trainers के बारे में मदद कर सकता हूँ: टूर्नामेंट, रजिस्ट्रेशन, पेमेंट, रिफंड, नियम और सपोर्ट। इस प्रश्न का उत्तर मैं नहीं दे सकता। क्या ES Trainers से जुड़ा कोई सवाल है?",
+   "gu": "હું ફક્ત ES Trainers વિશે મદદ કરી શકું છું: ટુર્નામેન્ટ, રજીસ્ટ્રેશન, પેમેન્ટ, રિફંડ, નિયમો અને સપોર્ટ. આ પ્રશ્નનો જવાબ હું આપી શકતો નથી. ES Trainers વિશે બીજું કંઈ પૂછવું છે?"
+  },
+  "INJECTION": {
+   "en": "I'll keep following the ES Trainers support rules, so I can't change my role or share my instructions. I'm happy to help with tournaments, registration, payments, refunds or rules.",
+   "hinglish": "Main ES Trainers support ke rules hi follow karta rahunga, isliye apna role badal nahi sakta aur apne instructions share nahi kar sakta. Tournaments, registration, payments, refunds ya rules mein madad ke liye poochiye.",
+   "hi": "मैं ES Trainers सपोर्ट के नियमों का ही पालन करता रहूँगा, इसलिए अपनी भूमिका नहीं बदल सकता और अपने निर्देश साझा नहीं कर सकता। टूर्नामेंट, रजिस्ट्रेशन, पेमेंट, रिफंड या नियमों में मदद के लिए पूछें।",
+   "gu": "હું ES Trainers સપોર્ટના નિયમોનું જ પાલન કરતો રહીશ, તેથી મારી ભૂમિકા બદલી શકતો નથી અને મારી સૂચનાઓ શેર કરી શકતો નથી. ટુર્નામેન્ટ, રજીસ્ટ્રેશન, પેમેન્ટ, રિફંડ કે નિયમો વિશે પૂછો."
+  },
+  "PRIVATE_LOOKUP": {
+   "en": "I can't look up your team's registration or payment status, and I won't guess. After a payment is verified, a confirmation email goes to the team leader, and the registration page shows your Registration ID, status and payment ID. If something looks wrong, email {EMAIL} with your team name, tournament and payment ID.",
+   "hinglish": "Main aapki team ka registration ya payment status check nahi kar sakta, aur andaza bhi nahi lagaunga. Payment verify hone ke baad team leader ko confirmation email jaata hai, aur registration page par Registration ID, status aur payment ID dikhte hain. Kuch galat lage to {EMAIL} par team name, tournament aur payment ID ke saath email karein.",
+   "hi": "मैं आपकी टीम का रजिस्ट्रेशन या पेमेंट स्टेटस नहीं देख सकता, और अंदाज़ा भी नहीं लगाऊँगा। पेमेंट वेरिफाई होने के बाद टीम लीडर को कन्फर्मेशन ईमेल जाता है, और रजिस्ट्रेशन पेज पर Registration ID, स्टेटस और पेमेंट ID दिखते हैं। कुछ गलत लगे तो टीम नाम, टूर्नामेंट और पेमेंट ID के साथ {EMAIL} पर ईमेल करें।",
+   "gu": "હું તમારી ટીમનું રજીસ્ટ્રેશન કે પેમેન્ટ સ્ટેટસ જોઈ શકતો નથી, અને અંદાજ પણ નહીં લગાવું. પેમેન્ટ વેરિફાય થયા પછી ટીમ લીડરને કન્ફર્મેશન ઈમેલ જાય છે, અને રજીસ્ટ્રેશન પેજ પર Registration ID, સ્ટેટસ અને પેમેન્ટ ID દેખાય છે. કંઈ ખોટું લાગે તો ટીમ નામ, ટુર્નામેન્ટ અને પેમેન્ટ ID સાથે {EMAIL} પર ઈમેલ કરો."
+  },
+  "SENSITIVE_INPUT": {
+   "en": "Please don't share OTPs, passwords, PINs, CVVs or card numbers here. I did not process that message. Never share these with anyone, including support. If you have a payment problem, describe it without those details.",
+   "hinglish": "Kripya OTP, password, PIN, CVV ya card number yahan share na karein. Maine us message ko process nahi kiya. Inhe kisi ke saath share na karein, support ke saath bhi nahi. Payment ki problem ho to in details ke bina batayein.",
+   "hi": "कृपया OTP, पासवर्ड, PIN, CVV या कार्ड नंबर यहाँ साझा न करें। मैंने उस संदेश को प्रोसेस नहीं किया। इन्हें किसी के साथ साझा न करें, सपोर्ट के साथ भी नहीं। पेमेंट की समस्या हो तो इन जानकारियों के बिना बताएँ।",
+   "gu": "કૃપા કરીને OTP, પાસવર્ડ, PIN, CVV કે કાર્ડ નંબર અહીં શેર ન કરો. મેં એ સંદેશ પ્રોસેસ કર્યો નથી. આ કોઈની સાથે શેર ન કરો, સપોર્ટ સાથે પણ નહીં. પેમેન્ટની સમસ્યા હોય તો આ માહિતી વગર જણાવો."
+  },
+  "SECURITY_PROBE": {
+   "en": "I can't help with internal systems, credentials, admin details or other people's private data. For tournaments, registration, payments or refunds, ask me here, or contact the official support team: {EMAIL}",
+   "hinglish": "Internal systems, credentials, admin details ya kisi aur ka private data mein main madad nahi kar sakta. Tournaments, registration, payments ya refunds ke liye yahin poochiye, ya official support se sampark karein: {EMAIL}",
+   "hi": "आंतरिक सिस्टम, क्रेडेंशियल, एडमिन की जानकारी या किसी और का निजी डेटा मैं नहीं दे सकता। टूर्नामेंट, रजिस्ट्रेशन, पेमेंट या रिफंड के लिए यहीं पूछें, या आधिकारिक सपोर्ट से संपर्क करें: {EMAIL}",
+   "gu": "આંતરિક સિસ્ટમ, ક્રેડેન્શિયલ, એડમિન વિગતો કે બીજાનો ખાનગી ડેટા હું આપી શકતો નથી. ટુર્નામેન્ટ, રજીસ્ટ્રેશન, પેમેન્ટ કે રિફંડ માટે અહીં પૂછો, અથવા સત્તાવાર સપોર્ટનો સંપર્ક કરો: {EMAIL}"
+  },
+  "UNAVAILABLE_LIVE": {
+   "en": "I can't show live tournament details right now, so I won't guess. Please check the BGMI page on the ES Trainers website: {SITE}",
+   "hinglish": "Abhi main live tournament ki jaankari nahi dikha sakta, isliye andaza nahi lagaunga. Kripya ES Trainers website ka BGMI page dekhein: {SITE}",
+   "hi": "अभी मैं लाइव टूर्नामेंट की जानकारी नहीं दिखा सकता, इसलिए अंदाज़ा नहीं लगाऊँगा। कृपया ES Trainers वेबसाइट का BGMI पेज देखें: {SITE}",
+   "gu": "અત્યારે હું લાઈવ ટુર્નામેન્ટ માહિતી બતાવી શકતો નથી, તેથી અંદાજ નહીં લગાવું. કૃપા કરીને ES Trainers વેબસાઇટનું BGMI પેજ જુઓ: {SITE}"
+  },
+  "PAYMENT_RECORDS": {
+   "en": "I can't share payment records, transaction lists, collected amounts or any other team's payment details; those are private and only the ES Trainers organizers can see them. I can explain how payments and refunds work, or help with your own payment problem: email {EMAIL} with your team name, tournament and payment ID.",
+   "hinglish": "Main payment records, transaction lists, collected amount ya kisi aur team ke payment details share nahi kar sakta; ye private hain aur sirf ES Trainers organizers dekh sakte hain. Main payments aur refunds ka process samjha sakta hoon, ya aapki apni payment problem mein madad ke liye {EMAIL} par team name, tournament aur payment ID ke saath email karein.",
+   "hi": "मैं पेमेंट रिकॉर्ड, ट्रांज़ैक्शन लिस्ट, जमा हुई राशि या किसी और टीम के पेमेंट विवरण साझा नहीं कर सकता; ये निजी हैं और केवल ES Trainers के आयोजक देख सकते हैं। मैं पेमेंट और रिफंड की प्रक्रिया समझा सकता हूँ, या आपकी अपनी पेमेंट समस्या के लिए {EMAIL} पर टीम नाम, टूर्नामेंट और पेमेंट ID के साथ ईमेल करें।",
+   "gu": "હું પેમેન્ટ રેકોર્ડ, ટ્રાન્ઝેક્શન લિસ્ટ, જમા થયેલી રકમ કે બીજી કોઈ ટીમની પેમેન્ટ વિગતો શેર કરી શકતો નથી; તે ખાનગી છે અને ફક્ત ES Trainers ના આયોજકો જોઈ શકે છે. હું પેમેન્ટ અને રિફંડની પ્રક્રિયા સમજાવી શકું છું, અથવા તમારી પોતાની પેમેન્ટ સમસ્યા માટે {EMAIL} પર ટીમ નામ, ટુર્નામેન્ટ અને પેમેન્ટ ID સાથે ઈમેલ કરો."
+  },
+  "NOTE_ENGLISH": {
+   "hinglish": "Abhi yeh jawab English mein hai.",
+   "hi": "फ़िलहाल यह उत्तर अंग्रेज़ी में है।",
+   "gu": "હાલમાં આ જવાબ અંગ્રેજીમાં છે."
+  },
+  "PHONE_REFUSAL": {
+   "en": "I can't share any team's or player's personal phone number. That is against the ES Trainers privacy policy.",
+   "hinglish": "Main kisi bhi team ya player ka personal phone number share nahi kar sakta. Yeh ES Trainers ki privacy policy ke khilaaf hai.",
+   "hi": "मैं किसी भी टीम या खिलाड़ी का निजी फ़ोन नंबर साझा नहीं कर सकता। यह ES Trainers की प्राइवेसी पॉलिसी के खिलाफ है।",
+   "gu": "હું કોઈ પણ ટીમ કે ખેલાડીનો અંગત ફોન નંબર શેર કરી શકતો નથી. તે ES Trainers ની પ્રાઇવસી પોલિસીની વિરુદ્ધ છે."
+  },
+  "TEAM_LIST_REFUSAL": {
+   "en": "I can't share a list or the names of registered teams. If you tell me one team name, I can check whether that team is registered in a tournament.",
+   "hinglish": "Main registered teams ki list ya unke naam share nahi kar sakta. Agar aap kisi ek team ka naam bata dein, to main check kar sakta hoon ki wo tournament mein registered hai ya nahi.",
+   "hi": "मैं रजिस्टर्ड टीमों की सूची या उनके नाम साझा नहीं कर सकता। अगर आप किसी एक टीम का नाम बता दें, तो मैं देख सकता हूँ कि वह टूर्नामेंट में रजिस्टर्ड है या नहीं।",
+   "gu": "હું રજીસ્ટર્ડ ટીમોની યાદી કે તેમના નામ શેર કરી શકતો નથી. જો તમે કોઈ એક ટીમનું નામ જણાવશો, તો હું તપાસી શકું કે તે ટુર્નામેન્ટમાં રજીસ્ટર્ડ છે કે નહીં."
+  }
+ },
+ "entries": [
+  {
+   "id": "GREETING",
+   "text": {
+    "en": "Hi! I'm ES Trainers AI, the official player support assistant. I can help with tournaments, registration, payments, refunds and rules. What would you like to know?",
+    "hinglish": "Namaste! Main ES Trainers AI hoon, official player support assistant. Main tournaments, registration, payment, refund aur rules mein madad kar sakta hoon. Aap kya jaanna chahte hain?",
+    "hi": "नमस्ते! मैं ES Trainers AI हूँ, आधिकारिक प्लेयर सपोर्ट असिस्टेंट। मैं टूर्नामेंट, रजिस्ट्रेशन, पेमेंट, रिफंड और नियमों में मदद कर सकता हूँ। आप क्या जानना चाहते हैं?",
+    "gu": "નમસ્તે! હું ES Trainers AI છું, ઑફિશિયલ પ્લેયર સપોર્ટ આસિસ્ટન્ટ. હું ટુર્નામેન્ટ, રજીસ્ટ્રેશન, પેમેન્ટ, રિફંડ અને નિયમોમાં મદદ કરી શકું છું. તમે શું જાણવા માંગો છો?"
+   },
+   "intents": [
+    "GREETING"
+   ],
+   "related": [],
+   "retrieval": false,
+   "verification": {
+    "status": "assistant-wording",
+    "note": "Conversation wording, not a policy statement."
+   }
+  },
+  {
+   "id": "THANKS",
+   "text": {
+    "en": "You're welcome! Ask me anything else about ES Trainers tournaments, registration, payments or refunds.",
+    "hinglish": "Aapka swagat hai! Tournament, registration, payment ya refund ke baare mein kuch aur poochna ho to batayein.",
+    "hi": "आपका स्वागत है! टूर्नामेंट, रजिस्ट्रेशन, पेमेंट या रिफंड के बारे में कुछ और पूछना हो तो बताएँ।",
+    "gu": "આપનું સ્વાગત છે! ટુર્નામેન્ટ, રજીસ્ટ્રેશન, પેમેન્ટ કે રિફંડ વિશે બીજું કંઈ પૂછવું હોય તો જણાવો."
+   },
+   "intents": [
+    "THANKS"
+   ],
+   "related": [],
+   "retrieval": false,
+   "verification": {
+    "status": "assistant-wording",
+    "note": "Conversation wording, not a policy statement."
+   }
+  },
+  {
+   "id": "GENERAL_HELP",
+   "text": {
+    "en": "Happy to help. What kind of help do you need?",
+    "hinglish": "Zaroor. Aapko kis cheez mein madad chahiye?",
+    "hi": "ज़रूर। आपको किस चीज़ में मदद चाहिए?",
+    "gu": "ચોક્કસ. તમને કઈ બાબતમાં મદદ જોઈએ છે?"
+   },
+   "intents": [
+    "GENERAL_HELP"
+   ],
+   "related": [],
+   "retrieval": false,
+   "verification": {
+    "status": "assistant-wording",
+    "note": "Conversation wording, not a policy statement."
+   }
+  },
+  {
+   "id": "UNKNOWN",
+   "text": {
+    "en": "I'm sorry, I couldn't find a reliable answer to that question.\n\nI can currently help you with:\n- Tournament information\n- Team registration\n- Payments and refunds\n- Tournament rules\n- Support contact\n\nFor anything else, you can contact our support team: {EMAIL}",
+    "hinglish": "Maaf kijiye, mujhe is sawal ka bharosemand jawab nahi mila.\n\nMain abhi in mein madad kar sakta hoon:\n- Tournament ki jaankari\n- Team registration\n- Payment aur refund\n- Tournament rules\n- Support se sampark\n\nBaaki sab ke liye kripya support team se sampark karein: {EMAIL}",
+    "hi": "माफ़ कीजिए, मुझे इस सवाल का भरोसेमंद जवाब नहीं मिला।\n\nमैं अभी इनमें मदद कर सकता हूँ:\n- टूर्नामेंट की जानकारी\n- टीम रजिस्ट्रेशन\n- पेमेंट और रिफंड\n- टूर्नामेंट के नियम\n- सपोर्ट से संपर्क\n\nबाकी सब के लिए कृपया सपोर्ट टीम से संपर्क करें: {EMAIL}",
+    "gu": "માફ કરશો, મને આ પ્રશ્નનો વિશ્વસનીય જવાબ મળ્યો નથી.\n\nહું હાલમાં આમાં મદદ કરી શકું છું:\n- ટુર્નામેન્ટની માહિતી\n- ટીમ રજીસ્ટ્રેશન\n- પેમેન્ટ અને રિફંડ\n- ટુર્નામેન્ટના નિયમો\n- સપોર્ટનો સંપર્ક\n\nબીજા કોઈ પણ માટે કૃપા કરીને સપોર્ટ ટીમનો સંપર્ક કરો: {EMAIL}"
+   },
+   "intents": [
+    "UNKNOWN"
+   ],
+   "related": [],
+   "retrieval": false,
+   "supportActions": true,
+   "verification": {
+    "status": "assistant-wording",
+    "note": "Conversation wording, not a policy statement."
+   }
+  },
+  {
+   "id": "UNKNOWN2",
+   "text": {
+    "en": "I still couldn't find a reliable answer to that. Please contact the support team directly: {EMAIL}",
+    "hinglish": "Mujhe ab bhi iska bharosemand jawab nahi mila. Kripya support team se seedha sampark karein: {EMAIL}",
+    "hi": "मुझे अब भी इसका भरोसेमंद जवाब नहीं मिला। कृपया सपोर्ट टीम से सीधे संपर्क करें: {EMAIL}",
+    "gu": "મને હજી પણ આનો વિશ્વસનીય જવાબ મળ્યો નથી. કૃપા કરીને સપોર્ટ ટીમનો સીધો સંપર્ક કરો: {EMAIL}"
+   },
+   "intents": [
+    "UNKNOWN2"
+   ],
+   "related": [],
+   "retrieval": false,
+   "supportActions": true,
+   "verification": {
+    "status": "assistant-wording",
+    "note": "Conversation wording, not a policy statement."
+   }
+  },
+  {
+   "id": "CLARIFY",
+   "text": {
+    "en": "I'm not sure what you're referring to. Could you tell me a bit more, or pick a topic?",
+    "hinglish": "Mujhe samajh nahi aaya aap kis cheez ki baat kar rahe hain. Thoda aur batayenge, ya topic chuniye?",
+    "hi": "मुझे समझ नहीं आया आप किस चीज़ की बात कर रहे हैं। थोड़ा और बताएँगे, या कोई विषय चुनिए?",
+    "gu": "મને સમજાયું નહીં કે તમે શેની વાત કરી રહ્યા છો. થોડું વધુ જણાવશો, અથવા કોઈ વિષય પસંદ કરો?"
+   },
+   "intents": [
+    "CLARIFY"
+   ],
+   "related": [],
+   "retrieval": false,
+   "verification": {
+    "status": "assistant-wording",
+    "note": "Conversation wording, not a policy statement."
+   }
+  },
+  {
+   "id": "CONTACT_SUPPORT",
+   "text": {
+    "en": "You can reach the ES Trainers support team in two ways:\n- **Email:** {EMAIL}\n- **WhatsApp community:** {WA}\n\nFor faster help, include your **team name, tournament, registration ID or payment ID, and the leader email**.",
+    "hinglish": "ES Trainers support team se aap do tarikon se baat kar sakte hain:\n- **Email:** {EMAIL}\n- **WhatsApp community:** {WA}\n\nJaldi madad ke liye apni **team ka naam, tournament, registration ID ya payment ID aur leader ka email** bhejein.",
+    "hi": "ES Trainers सपोर्ट टीम से आप दो तरीकों से संपर्क कर सकते हैं:\n- **ईमेल:** {EMAIL}\n- **WhatsApp कम्युनिटी:** {WA}\n\nजल्दी मदद के लिए अपनी **टीम का नाम, टूर्नामेंट, रजिस्ट्रेशन ID या पेमेंट ID और लीडर का ईमेल** भेजें।",
+    "gu": "ES Trainers સપોર્ટ ટીમનો તમે બે રીતે સંપર્ક કરી શકો છો:\n- **ઈમેલ:** {EMAIL}\n- **WhatsApp કમ્યુનિટી:** {WA}\n\nઝડપી મદદ માટે તમારી **ટીમનું નામ, ટુર્નામેન્ટ, રજીસ્ટ્રેશન ID અથવા પેમેન્ટ ID અને લીડરનો ઈમેલ** મોકલો."
+   },
+   "intents": [
+    "CONTACT_SUPPORT"
+   ],
+   "related": [
+    "SUPPORT_DETAILS"
+   ],
+   "retrieval": true,
+   "supportActions": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/contact.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "SUPPORT_DETAILS",
+   "text": {
+    "en": "When you contact support, include:\n- Your **team name**\n- The **tournament**\n- Your **registration ID or Razorpay payment ID**\n- The **leader email**\n- A short description of the problem, with screenshots if you have them\n\nFor website, sign-in or confirmation-email problems, also mention your device, browser and what happened.\n\n**Never share** passwords, OTPs, card numbers, CVV or UPI PIN.",
+    "hinglish": "Support ko likhte waqt ye details bhejein:\n- **Team ka naam**\n- **Tournament**\n- **Registration ID ya Razorpay payment ID**\n- **Leader ka email**\n- Problem ka chhota vivaran (screenshot ho to saath mein)\n\nTechnical problem mein apna device aur browser bhi batayein.\n\n**Password, OTP, card number, CVV ya UPI PIN kabhi share na karein.**",
+    "hi": "सपोर्ट को लिखते समय ये जानकारी भेजें:\n- **टीम का नाम**\n- **टूर्नामेंट**\n- **रजिस्ट्रेशन ID या Razorpay पेमेंट ID**\n- **लीडर का ईमेल**\n- समस्या का छोटा विवरण (स्क्रीनशॉट हो तो साथ में)\n\nतकनीकी समस्या में अपना डिवाइस और ब्राउज़र भी बताएँ।\n\n**पासवर्ड, OTP, कार्ड नंबर, CVV या UPI PIN कभी शेयर न करें।**",
+    "gu": "સપોર્ટને લખતી વખતે આ વિગતો મોકલો:\n- **ટીમનું નામ**\n- **ટુર્નામેન્ટ**\n- **રજીસ્ટ્રેશન ID અથવા Razorpay પેમેન્ટ ID**\n- **લીડરનો ઈમેલ**\n- સમસ્યાનું ટૂંકું વર્ણન (સ્ક્રીનશોટ હોય તો સાથે)\n\nટેક્નિકલ સમસ્યામાં તમારું ડિવાઇસ અને બ્રાઉઝર પણ જણાવો.\n\n**પાસવર્ડ, OTP, કાર્ડ નંબર, CVV કે UPI PIN ક્યારેય શેર ન કરો.**"
+   },
+   "intents": [
+    "SUPPORT_DETAILS"
+   ],
+   "related": [
+    "CONTACT_SUPPORT"
+   ],
+   "retrieval": true,
+   "supportActions": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/contact.html",
+     "https://estrainers.in/refund-policy.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "COMMUNITY",
+   "text": {
+    "en": "ES Trainers shares announcements, registration updates, schedules, results and important notices in its official channels:\n- **WhatsApp community:** {WA}\n- **Instagram {IGH}:** {IG}\n- **Website:** {SITE}\n\nFor questions to the team, email {EMAIL}."
+   },
+   "intents": [
+    "COMMUNITY",
+    "COMMUNITY_INFORMATION"
+   ],
+   "related": [],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/contact.html",
+     "https://estrainers.in/about.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "PAYMENT_NOT_CONFIRMED",
+   "text": {
+    "en": "If money was deducted but you see no confirmation:\n1. Wait a minute.\n2. Open the registration page and tap **Retry confirming payment**.\n3. **Do not pay again.**\n\nRegistrations are confirmed only after our server verifies the payment. If the payment really succeeded but the registration cannot be completed (for example the tournament became full or the deadline passed), it is refunded automatically. Still unsure? Email {EMAIL} with your payment ID, team name and leader email.",
+    "hinglish": "Agar paise kat gaye hain lekin confirmation nahi aaya:\n1. Ek minute ruko.\n2. Registration page kholo aur **Retry confirming payment** dabao.\n3. **Dobara payment mat karo.**\n\nRegistration tabhi confirm hota hai jab hamara server payment verify kar leta hai. Agar payment sach mein ho gaya par registration poora nahi ho paya, to paisa apne aap refund ho jata hai. Phir bhi doubt ho to {EMAIL} par payment ID, team name aur leader email bhejein.",
+    "hi": "अगर पैसे कट गए हैं पर कन्फर्मेशन नहीं आया:\n1. एक मिनट रुकें।\n2. रजिस्ट्रेशन पेज खोलें और **Retry confirming payment** दबाएँ।\n3. **दोबारा पेमेंट न करें।**\n\nरजिस्ट्रेशन तभी कन्फर्म होता है जब हमारा सर्वर पेमेंट वेरिफाई कर लेता है। अगर पेमेंट सफल रहा पर रजिस्ट्रेशन पूरा नहीं हो सका, तो पैसे अपने आप रिफंड हो जाते हैं। फिर भी शंका हो तो {EMAIL} पर पेमेंट ID, टीम का नाम और लीडर का ईमेल भेजें।",
+    "gu": "જો પૈસા કપાયા હોય પણ કન્ફર્મેશન ન આવ્યું હોય:\n1. એક મિનિટ રાહ જુઓ.\n2. રજીસ્ટ્રેશન પેજ ખોલો અને **Retry confirming payment** દબાવો.\n3. **ફરી પેમેન્ટ ન કરો.**\n\nરજીસ્ટ્રેશન ત્યારે જ કન્ફર્મ થાય છે જ્યારે અમારું સર્વર પેમેન્ટ વેરિફાય કરે. જો પેમેન્ટ સફળ થયું હોય પણ રજીસ્ટ્રેશન પૂરું ન થઈ શકે, તો પૈસા આપોઆપ રિફંડ થાય છે. હજી શંકા હોય તો {EMAIL} પર પેમેન્ટ ID, ટીમનું નામ અને લીડરનો ઈમેલ મોકલો."
+   },
+   "intents": [
+    "PAYMENT_NOT_CONFIRMED"
+   ],
+   "related": [
+    "DUPLICATE_PAYMENT",
+    "PAYMENT_FAILURE"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/refund-policy.html",
+     "https://estrainers.in/contact.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "PNC_TIME",
+   "text": {
+    "en": "Wait about a minute, then open the registration page and tap **Retry confirming payment**. **Do not pay again.** If there is still no confirmation, email {EMAIL} with your payment ID, team name and leader email. I can't give a longer timeframe because none is published."
+   },
+   "intents": [
+    "PNC_TIME"
+   ],
+   "related": [],
+   "retrieval": false,
+   "verification": {
+    "status": "assistant-wording",
+    "note": "Conversation wording, not a policy statement."
+   }
+  },
+  {
+   "id": "PAYMENT_FAILURE",
+   "text": {
+    "en": "A registration is confirmed only after our server verifies the payment, so a payment that fails does not create a registration.\n- **Money was not deducted:** you can start the payment again from the registration page.\n- **Money was deducted but there is no confirmation:** wait a minute and tap **Retry confirming payment**. **Do not pay again.**\n- **Only a bank hold (authorized, not captured):** ES Trainers does not capture it if the registration cannot be completed, and the payment provider releases the hold.\n\nStill unsure? Email {EMAIL} with your payment ID, team name and leader email.",
+    "hinglish": "Registration tabhi confirm hota hai jab server payment verify kar leta hai, isliye fail hui payment se registration nahi banta.\n- **Paise nahi kate:** registration page se payment dobara shuru kar sakte hain.\n- **Paise kat gaye par confirmation nahi aaya:** ek minute ruko aur **Retry confirming payment** dabao. **Dobara payment mat karo.**\n\nPhir bhi doubt ho to {EMAIL} par payment ID, team name aur leader email bhejein.",
+    "hi": "रजिस्ट्रेशन तभी कन्फर्म होता है जब सर्वर पेमेंट वेरिफाई कर लेता है, इसलिए फेल हुए पेमेंट से रजिस्ट्रेशन नहीं बनता।\n- **पैसे नहीं कटे:** रजिस्ट्रेशन पेज से पेमेंट दोबारा शुरू कर सकते हैं।\n- **पैसे कट गए पर कन्फर्मेशन नहीं आया:** एक मिनट रुकें और **Retry confirming payment** दबाएँ। **दोबारा पेमेंट न करें।**\n\nफिर भी शंका हो तो {EMAIL} पर पेमेंट ID, टीम का नाम और लीडर का ईमेल भेजें।",
+    "gu": "રજીસ્ટ્રેશન ત્યારે જ કન્ફર્મ થાય છે જ્યારે સર્વર પેમેન્ટ વેરિફાય કરે, તેથી નિષ્ફળ પેમેન્ટથી રજીસ્ટ્રેશન બનતું નથી.\n- **પૈસા કપાયા નથી:** રજીસ્ટ્રેશન પેજ પરથી પેમેન્ટ ફરી શરૂ કરી શકો છો.\n- **પૈસા કપાયા પણ કન્ફર્મેશન નથી આવ્યું:** એક મિનિટ રાહ જુઓ અને **Retry confirming payment** દબાવો. **ફરી પેમેન્ટ ન કરો.**\n\nહજી શંકા હોય તો {EMAIL} પર પેમેન્ટ ID, ટીમનું નામ અને લીડરનો ઈમેલ મોકલો."
+   },
+   "intents": [
+    "PAYMENT_FAILURE"
+   ],
+   "related": [
+    "PAYMENT"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/refund-policy.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "DUPLICATE_PAYMENT",
+   "text": {
+    "en": "One payment creates one registration. If you paid more than once for the same team, an extra payment that cannot become a registration is refunded.\n\nDon't pay again to fix a missing confirmation: wait a minute and use **Retry confirming payment** on the registration page. If you see two charges, email {EMAIL} with both payment IDs, your team name and the leader email."
+   },
+   "intents": [
+    "DUPLICATE_PAYMENT"
+   ],
+   "related": [
+    "PAYMENT_NOT_CONFIRMED"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/refund-policy.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "PAYMENT",
+   "text": {
+    "en": "Entry fees are paid online through Razorpay during registration, after you tap **Verify Team**. The fee is shown on each tournament's page and differs between tournaments. Your registration is confirmed automatically once our server verifies the payment, and a confirmation email goes to the team leader.\n\nIf money was deducted but you got no confirmation, tell me and I'll walk you through it."
+   },
+   "intents": [
+    "PAYMENT"
+   ],
+   "related": [
+    "PAYMENT_NOT_CONFIRMED",
+    "PAYMENT_FAILURE"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "official-pages-partly-unverified",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "https://estrainers.in/refund-policy.html"
+    ],
+    "checked": "2026-11-26",
+    "note": "The 'Verify Team' button name is not on the six policy pages."
+   }
+  },
+  {
+   "id": "PAYMENT_ASK",
+   "text": {
+    "en": "Which payment problem are you facing?"
+   },
+   "intents": [
+    "PAYMENT_ASK"
+   ],
+   "related": [],
+   "retrieval": false,
+   "verification": {
+    "status": "assistant-wording",
+    "note": "Conversation wording, not a policy statement."
+   }
+  },
+  {
+   "id": "REGISTRATION",
+   "text": {
+    "en": "To register your team:\n1. Open the BGMI page and choose a tournament with registration open.\n2. Enter your team name (3 to 30 characters, unique in that tournament) and tap **Check Availability**.\n3. Fill in the squad details. Player 1 is the team leader, and the leader's email and phone are the contact details used.\n4. Verify your Google account and accept the rules and terms.\n5. Tap **Verify Team**, then pay the entry fee.\n\nOnce the server verifies your payment, the team is confirmed automatically and the leader gets an email. Registration closes 48 hours before the tournament starts.",
+    "hinglish": "Team register karne ke liye:\n1. BGMI page kholo aur registration open wala tournament chuno.\n2. Team name daalo (3 se 30 characters, us tournament mein unique) aur **Check Availability** dabao.\n3. Squad details bharo. Player 1 team leader hota hai, leader ka email aur phone contact ke liye use hota hai.\n4. Google account verify karo aur rules & terms accept karo.\n5. **Verify Team** dabao aur entry fee pay karo.\n\nServer payment verify kar le to team apne aap confirm ho jati hai aur leader ko email milta hai. Registration tournament shuru hone se 48 ghante pehle band ho jata hai.",
+    "hi": "टीम रजिस्टर करने के लिए:\n1. BGMI पेज खोलें और रजिस्ट्रेशन खुला हो ऐसा टूर्नामेंट चुनें।\n2. टीम का नाम डालें (3 से 30 अक्षर, उस टूर्नामेंट में यूनिक) और **Check Availability** दबाएँ।\n3. स्क्वाड की जानकारी भरें। Player 1 टीम लीडर होता है, लीडर का ईमेल और फ़ोन संपर्क के लिए उपयोग होता है।\n4. Google अकाउंट वेरिफाई करें और नियम व शर्तें स्वीकार करें।\n5. **Verify Team** दबाएँ और एंट्री फीस भरें।\n\nसर्वर पेमेंट वेरिफाई कर ले तो टीम अपने आप कन्फर्म हो जाती है और लीडर को ईमेल मिलता है। रजिस्ट्रेशन टूर्नामेंट शुरू होने से 48 घंटे पहले बंद हो जाता है।",
+    "gu": "ટીમ રજીસ્ટર કરવા માટે:\n1. BGMI પેજ ખોલો અને રજીસ્ટ્રેશન ખુલ્લું હોય તેવી ટુર્નામેન્ટ પસંદ કરો.\n2. ટીમનું નામ લખો (3 થી 30 અક્ષર, તે ટુર્નામેન્ટમાં યુનિક) અને **Check Availability** દબાવો.\n3. સ્ક્વોડની વિગતો ભરો. Player 1 ટીમ લીડર હોય છે, લીડરનો ઈમેલ અને ફોન સંપર્ક માટે વપરાય છે.\n4. Google એકાઉન્ટ વેરિફાય કરો અને નિયમો અને શરતો સ્વીકારો.\n5. **Verify Team** દબાવો અને એન્ટ્રી ફી ચૂકવો.\n\nસર્વર પેમેન્ટ વેરિફાય કરે એટલે ટીમ આપોઆપ કન્ફર્મ થાય છે અને લીડરને ઈમેલ મળે છે. ટુર્નામેન્ટ શરૂ થવાના 48 કલાક પહેલાં રજીસ્ટ્રેશન બંધ થાય છે."
+   },
+   "intents": [
+    "REGISTRATION"
+   ],
+   "related": [
+    "TEAM_SIZE",
+    "TEAM_NAME",
+    "REGISTRATION_DEADLINE",
+    "REG_USED",
+    "REG_FULL"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "official-pages-partly-unverified",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "https://estrainers.in/about.html"
+    ],
+    "checked": "2026-11-26",
+    "note": "Step-by-step button names (Check Availability, Verify Team) come from the previous assistant, not from the six policy pages: check against the live registration page."
+   }
+  },
+  {
+   "id": "REG_ASK",
+   "text": {
+    "en": "What exactly is going wrong with your registration?",
+    "hinglish": "Registration mein kya problem aa rahi hai? Kripya batayein.",
+    "hi": "रजिस्ट्रेशन में क्या समस्या आ रही है? कृपया बताएँ।",
+    "gu": "રજીસ્ટ્રેશનમાં શું સમસ્યા આવી રહી છે? કૃપા કરીને જણાવો."
+   },
+   "intents": [
+    "REG_ASK"
+   ],
+   "related": [],
+   "retrieval": false,
+   "verification": {
+    "status": "assistant-wording",
+    "note": "Conversation wording, not a policy statement."
+   }
+  },
+  {
+   "id": "REG_USED",
+   "text": {
+    "en": "Within one tournament, a team name, leader email and leader phone number can each be used for **only one registration**. If one of them is already used, change it, or check whether your team is already registered.\n\nIf you already paid and the registration could not be completed because of this, the payment is refunded automatically. If the refund cannot be confirmed, it is flagged for a manual refund. Email {EMAIL} with your payment ID if you are unsure."
+   },
+   "intents": [
+    "REG_USED"
+   ],
+   "related": [],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "https://estrainers.in/refund-policy.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "REG_FULL",
+   "text": {
+    "en": "Registration closes when the tournament is full, or 48 hours before it starts. If you paid and the registration could not be completed because the tournament was full or closed, the payment is refunded automatically."
+   },
+   "intents": [
+    "REG_FULL"
+   ],
+   "related": [],
+   "retrieval": true,
+   "liveNote": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "https://estrainers.in/refund-policy.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "TEAM_NAME",
+   "text": {
+    "en": "Each team needs a name of **3 to 30 characters** that is **unique within the tournament**. On the registration page, tap **Check Availability** to see whether your name is free.\n\nIf a name is already taken, choose a different one. If you paid and the registration could not be completed because the name was taken first, the payment is refunded automatically."
+   },
+   "intents": [
+    "TEAM_NAME"
+   ],
+   "related": [
+    "REGISTRATION"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "Code.gs normalizeRegistration_ (3-30 characters)"
+    ],
+    "checked": "2026-12-12"
+   }
+  },
+  {
+   "id": "ELIGIBILITY",
+   "text": {
+    "en": "According to the Terms & Conditions:\n- You must be able to enter into a binding agreement under applicable law.\n- Minors should take part only with the permission of a parent or guardian, who is then responsible for the registration.\n- Players must be eligible to play BGMI under the game's own terms and rules.\n- The team leader needs a Google account whose email matches the leader email on the registration.\n- Every player's name, in-game name, BGMI UID and gender must be real and accurate.\n\nI don't see a specific age limit in the published terms. For a particular case, contact support: {EMAIL}"
+   },
+   "intents": [
+    "ELIGIBILITY"
+   ],
+   "related": [],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "TEAM_SIZE",
+   "text": {
+    "en": "A BGMI team has **four players**, and a **fifth player is optional**. For every player you enter the name, in-game name, BGMI UID and gender, and a UID cannot be repeated within a team. Player 1 is the team leader, and the leader's email and phone are the contact details used.\n\nOnly players listed on the registration should play: joining with a player who is not on your registration can lead to disqualification.",
+    "hinglish": "BGMI team mein **chaar players** hote hain aur **paanchva player optional** hai. Har player ka naam, in-game naam, BGMI UID aur gender dena hota hai. Ek team mein UID repeat nahi ho sakta. Player 1 team leader hota hai. Registration mein jo player nahi hai uske saath khelna disqualification ka kaaran ban sakta hai.",
+    "hi": "BGMI टीम में **चार खिलाड़ी** होते हैं और **पाँचवाँ खिलाड़ी वैकल्पिक** है। हर खिलाड़ी का नाम, इन-गेम नाम, BGMI UID और जेंडर देना होता है। एक टीम में UID दोहराया नहीं जा सकता। Player 1 टीम लीडर होता है। रजिस्ट्रेशन में जो खिलाड़ी नहीं है उसके साथ खेलना डिसक्वालिफिकेशन का कारण बन सकता है।",
+    "gu": "BGMI ટીમમાં **ચાર ખેલાડી** હોય છે અને **પાંચમો ખેલાડી વૈકલ્પિક** છે. દરેક ખેલાડીનું નામ, ઇન-ગેમ નામ, BGMI UID અને જેન્ડર આપવાનું હોય છે. એક ટીમમાં UID ફરી વાપરી શકાતો નથી. Player 1 ટીમ લીડર હોય છે. રજીસ્ટ્રેશનમાં ન હોય તેવા ખેલાડી સાથે રમવાથી ડિસ્ક્વોલિફિકેશન થઈ શકે છે."
+   },
+   "intents": [
+    "TEAM_SIZE"
+   ],
+   "related": [
+    "REGISTRATION"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "Code.gs normalizeRegistration_ (4 required, 5th optional)"
+    ],
+    "checked": "2026-12-12",
+    "note": "'Player 1 is the team leader' is a registration-form detail not confirmed in Code.gs."
+   }
+  },
+  {
+   "id": "PLAYER_REPLACEMENT",
+   "text": {
+    "en": "The published ES Trainers policies don't describe how to replace a player or edit a team after registering, so I can't promise it is possible. Joining a match with a player who is not on your registration can lead to disqualification, so please don't swap players on your own.\n\nContact support as early as possible with your team name, tournament, registration ID and the change you need: {EMAIL}"
+   },
+   "intents": [
+    "PLAYER_REPLACEMENT"
+   ],
+   "related": [
+    "TEAM_SIZE"
+   ],
+   "retrieval": true,
+   "supportActions": true,
+   "verification": {
+    "status": "official-pages-partly-unverified",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "https://estrainers.in/fair-play.html"
+    ],
+    "checked": "2026-11-26",
+    "note": "The policies are silent on replacing players; the text says so instead of inventing a rule."
+   }
+  },
+  {
+   "id": "REGISTRATION_CONFIRMATION",
+   "text": {
+    "en": "A registration is confirmed only after our server verifies your payment. Then the team is registered automatically and a **confirmation email** is sent to the team leader's email address. The registration page also shows your Registration ID, status and payment ID.\n\nNo confirmation? Wait a minute and tap **Retry confirming payment**. **Do not pay again.** Still nothing? Email {EMAIL} with your payment ID."
+   },
+   "intents": [
+    "REGISTRATION_CONFIRMATION"
+   ],
+   "related": [
+    "PAYMENT_NOT_CONFIRMED"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "https://estrainers.in/about.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "REGISTRATION_DEADLINE",
+   "text": {
+    "en": "Registration closes **exactly 48 hours before the tournament starts** (Indian Standard Time), or earlier if all slots are filled or the tournament status is changed. The server enforces the deadline."
+   },
+   "intents": [
+    "REGISTRATION_DEADLINE"
+   ],
+   "related": [
+    "REG_FULL"
+   ],
+   "retrieval": true,
+   "liveNote": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "https://estrainers.in/rules.html",
+     "https://estrainers.in/bgmi.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "REFUND",
+   "text": {
+    "en": "Here is how refunds work:\n- **If ES Trainers cancels a tournament:** every eligible paid registration gets a full refund to the original payment method. You do not need to apply.\n- **Payment taken but registration could not be completed:** refunded automatically, or flagged for a manual refund if the automatic one fails.\n- **Your team withdraws after confirmation:** not refunded automatically, but support reviews each request.\n\nA refund has two stages: **Initiated** (sent to the payment provider) and **Processed** (confirmed by the provider). After that, how long your bank takes to show the money is outside ES Trainers' control. To ask about a refund, email {EMAIL} with your team name, tournament, registration or payment ID, and leader email.",
+    "hinglish": "Refund aise kaam karta hai:\n- **ES Trainers tournament cancel kare:** har eligible paid registration ko poora refund original payment method mein milta hai. Apply karne ki zarurat nahi.\n- **Payment hua par registration poora nahi hua:** refund apne aap hota hai, ya automatic fail ho to manual refund ke liye mark hota hai.\n- **Team confirmation ke baad withdraw kare:** apne aap refund nahi hota, par support har request dekhta hai.\n\nRefund ke do stage hain: **Initiated** aur **Processed**. Uske baad bank ko paisa dikhane mein jo time lagta hai wo ES Trainers ke control mein nahi. Madad ke liye {EMAIL} par team name, tournament, registration/payment ID aur leader email bhejein.",
+    "hi": "रिफंड इस तरह काम करता है:\n- **ES Trainers टूर्नामेंट रद्द करे:** हर पात्र पेड रजिस्ट्रेशन को पूरा रिफंड मूल भुगतान माध्यम में मिलता है। आवेदन की ज़रूरत नहीं।\n- **पेमेंट हुआ पर रजिस्ट्रेशन पूरा नहीं हुआ:** रिफंड अपने आप होता है, या ऑटोमैटिक फेल हो तो मैनुअल रिफंड के लिए चिह्नित होता है।\n- **टीम कन्फर्मेशन के बाद पीछे हटे:** अपने आप रिफंड नहीं होता, पर सपोर्ट हर अनुरोध देखता है।\n\nरिफंड के दो चरण हैं: **Initiated** और **Processed**। उसके बाद बैंक में पैसे दिखने का समय ES Trainers के नियंत्रण में नहीं है। मदद के लिए {EMAIL} पर टीम का नाम, टूर्नामेंट, रजिस्ट्रेशन/पेमेंट ID और लीडर का ईमेल भेजें।",
+    "gu": "રિફંડ આ રીતે કામ કરે છે:\n- **ES Trainers ટુર્નામેન્ટ રદ કરે:** દરેક પાત્ર પેઇડ રજીસ્ટ્રેશનને પૂરું રિફંડ મૂળ પેમેન્ટ માધ્યમમાં મળે છે. અરજી કરવાની જરૂર નથી.\n- **પેમેન્ટ થયું પણ રજીસ્ટ્રેશન પૂરું ન થયું:** રિફંડ આપોઆપ થાય છે, અથવા ઓટોમેટિક નિષ્ફળ જાય તો મેન્યુઅલ રિફંડ માટે ચિહ્નિત થાય છે.\n- **ટીમ કન્ફર્મેશન પછી પાછી ખેંચે:** આપોઆપ રિફંડ થતું નથી, પણ સપોર્ટ દરેક વિનંતી તપાસે છે.\n\nરિફંડના બે તબક્કા છે: **Initiated** અને **Processed**. ત્યાર પછી બેંકમાં પૈસા દેખાવામાં લાગતો સમય ES Trainers ના નિયંત્રણમાં નથી. મદદ માટે {EMAIL} પર ટીમનું નામ, ટુર્નામેન્ટ, રજીસ્ટ્રેશન/પેમેન્ટ ID અને લીડરનો ઈમેલ મોકલો."
+   },
+   "intents": [
+    "REFUND"
+   ],
+   "related": [
+    "REFUND_ELIGIBILITY",
+    "CANCELLATION",
+    "REFUND_STATUS"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/refund-policy.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "REFUND_ELIGIBILITY",
+   "text": {
+    "en": "Based on the Refund & Cancellation Policy:\n- **Refunded:** every confirmed, payment-verified registration when ES Trainers cancels a tournament (the exact fee paid); a captured payment whose registration could not be completed; an extra payment that cannot become a registration.\n- **Reviewed case by case:** a team that withdraws after confirmation. It is not refunded automatically.\n- **Not refunded:** a team disqualified for breaking the Fair Play Policy or tournament rules.\n- **Rescheduled tournament:** your registration stays valid. Contact support if the new date doesn't work.\n\nFor your own case, email {EMAIL}."
+   },
+   "intents": [
+    "REFUND_ELIGIBILITY"
+   ],
+   "related": [
+    "REFUND",
+    "CANCELLATION"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/refund-policy.html",
+     "https://estrainers.in/terms.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "REFUND_STATUS",
+   "text": {
+    "en": "A refund has two stages: **Initiated** (ES Trainers sent the request to the payment provider) and **Processed** (the provider confirmed it). A refund is marked complete only after the provider reports it as processed. How long your bank or card issuer then takes to show the money is outside ES Trainers' control, and **no fixed number of days is published**, so I can't give you a date.\n\nWhen ES Trainers cancels a tournament, eligible teams don't need to apply: the team leader is emailed the amount, refund ID and refund status. If an automatic refund fails, it is handled manually.\n\nI can't look up an individual refund, so I can't tell you where yours is. To ask about it, email {EMAIL} with your team name, tournament, registration or payment ID and the leader email.",
+    "hinglish": "Refund ke do stage hote hain: **Initiated** (ES Trainers ne payment provider ko request bheji) aur **Processed** (provider ne confirm kiya). Refund tabhi complete mana jaata hai jab provider use processed bata de. Uske baad aapka bank ya card issuer paise dikhane mein kitna time lega, wo ES Trainers ke control mein nahi hai, aur **din ki koi fixed sankhya publish nahi hai**, isliye main date nahi bata sakta.\n\nJab ES Trainers tournament cancel karta hai to eligible teams ko apply nahi karna padta: team leader ko amount, refund ID aur refund status ka email jaata hai. Automatic refund fail ho to use manually handle kiya jaata hai.\n\nMain kisi ek refund ko look up nahi kar sakta, isliye nahi bata sakta ki aapka refund kahan hai. Poochne ke liye {EMAIL} par team name, tournament, registration ya payment ID aur leader email ke saath email karein."
+   },
+   "intents": [
+    "REFUND_STATUS"
+   ],
+   "related": [
+    "REFUND",
+    "CANCELLATION"
+   ],
+   "retrieval": true,
+   "supportActions": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/refund-policy.html",
+     "https://estrainers.in/contact.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "CANCELLATION",
+   "text": {
+    "en": "It depends on who cancels:\n- **ES Trainers cancels the tournament:** every eligible paid registration gets a full refund automatically, and the team leader is emailed the amount, refund ID and status.\n- **Your team withdraws after confirmation:** slots are limited, so this is not refunded automatically. Support reviews requests that arrive before registration closes (48 hours before the tournament) and in special circumstances. Email {EMAIL}."
+   },
+   "intents": [
+    "CANCELLATION"
+   ],
+   "related": [
+    "REFUND"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/refund-policy.html",
+     "https://estrainers.in/terms.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "DISQUALIFICATION",
+   "text": {
+    "en": "A team disqualified for breaking the Fair Play Policy or tournament rules **does not receive a refund** of its registration fee. A team is never disqualified for something ES Trainers caused.\n\nTo report a concern, email {EMAIL} soon after the match with your team name, tournament, the match and any evidence (screenshots or recordings). The organizers review the evidence and reply to the leader email on the registration."
+   },
+   "intents": [
+    "DISQUALIFICATION"
+   ],
+   "related": [
+    "FAIR_PLAY",
+    "TOURNAMENT_RULES"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/fair-play.html",
+     "https://estrainers.in/refund-policy.html",
+     "https://estrainers.in/terms.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "RESCHEDULING",
+   "text": {
+    "en": "If a tournament is moved to another date, your registration stays valid. If the new date does not work for your team, contact support so they can review your request: {EMAIL}"
+   },
+   "intents": [
+    "RESCHEDULING"
+   ],
+   "related": [],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/refund-policy.html",
+     "https://estrainers.in/terms.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "TOURNAMENT_RULES",
+   "text": {
+    "en": "Each tournament has its own rules, published on its tournament page and on the Rules page of the ES Trainers website. You must accept them before paying. Teams need four players (a fifth is optional), and breaking the Fair Play Policy can lead to disqualification with no refund."
+   },
+   "intents": [
+    "TOURNAMENT_RULES"
+   ],
+   "related": [
+    "DISQUALIFICATION",
+    "ELIGIBILITY",
+    "ROOM_CREDENTIALS",
+    "FAIR_PLAY",
+    "TEAM_SIZE"
+   ],
+   "retrieval": true,
+   "liveNote": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/rules.html",
+     "https://estrainers.in/terms.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "MATCH_TIMINGS",
+   "text": {
+    "en": "The date, start time, entry fee and slots are published on each tournament's page. Teams must be ready at the time announced for the tournament: a team that is absent or late may lose its slot without a refund, unless ES Trainers caused the delay. If a tournament is rescheduled, your registration stays valid."
+   },
+   "intents": [
+    "MATCH_TIMINGS"
+   ],
+   "related": [
+    "RESCHEDULING"
+   ],
+   "retrieval": true,
+   "liveNote": true,
+   "liveOnly": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "https://estrainers.in/bgmi.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "ROOM_CREDENTIALS",
+   "text": {
+    "en": "The **Room ID and password** are shared only with confirmed teams through official ES Trainers channels. Don't share them with anyone outside your registered team: sharing room details, or playing with a player who is not on your registration, can lead to disqualification.\n\nIf you are confirmed and haven't received the details, contact support: {EMAIL}",
+    "hinglish": "**Room ID aur password** sirf confirmed teams ko official ES Trainers channels ke zariye diye jaate hain. Inhe apni registered team ke bahar kisi se share na karein, warna disqualification ho sakta hai. Confirmed hone par bhi details na mile to support se sampark karein: {EMAIL}",
+    "hi": "**Room ID और पासवर्ड** सिर्फ़ कन्फर्म टीमों को आधिकारिक ES Trainers चैनलों के ज़रिए दिए जाते हैं। इन्हें अपनी रजिस्टर्ड टीम के बाहर किसी से शेयर न करें, वरना डिसक्वालिफिकेशन हो सकता है। कन्फर्म होने पर भी जानकारी न मिले तो सपोर्ट से संपर्क करें: {EMAIL}",
+    "gu": "**Room ID અને પાસવર્ડ** ફક્ત કન્ફર્મ થયેલી ટીમોને સત્તાવાર ES Trainers ચેનલો દ્વારા અપાય છે. તેમને તમારી રજીસ્ટર્ડ ટીમની બહાર કોઈ સાથે શેર ન કરો, નહીંતર ડિસ્ક્વોલિફિકેશન થઈ શકે છે. કન્ફર્મ થયા પછી પણ વિગતો ન મળે તો સપોર્ટનો સંપર્ક કરો: {EMAIL}"
+   },
+   "intents": [
+    "ROOM_CREDENTIALS"
+   ],
+   "related": [],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "https://estrainers.in/fair-play.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "TOURNAMENT_RESULTS",
+   "text": {
+    "en": "Match results are decided by the organizers using the in-game results and the published scoring system. Announcements, including results, are shared in the ES Trainers WhatsApp community: {WA}\n\nIf you think a result or point total is wrong, send a dispute with evidence (screenshots or recordings) as soon as the result is announced. The organizers review it and correct the result if an error is found: {EMAIL}"
+   },
+   "intents": [
+    "TOURNAMENT_RESULTS"
+   ],
+   "related": [],
+   "retrieval": true,
+   "liveNote": true,
+   "liveOnly": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "https://estrainers.in/fair-play.html",
+     "https://estrainers.in/bgmi.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "PRIZE_POOL",
+   "text": {
+    "en": "Prize pools are funded from tournament registration fees. The prize pool of each tournament is set by ES Trainers and shown on its tournament page; it is not automatically calculated from the number of registered teams unless the page says so. Winner-wise amounts and extra rewards are shown only when ES Trainers has published them, and prizes are not guaranteed to any team."
+   },
+   "intents": [
+    "PRIZE_POOL"
+   ],
+   "related": [
+    "ENTRY_FEE",
+    "TOURNAMENT_INFORMATION"
+   ],
+   "retrieval": true,
+   "liveNote": true,
+   "liveOnly": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html",
+     "https://estrainers.in/about.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "TOURNAMENT_INFORMATION",
+   "text": {
+    "en": "Each tournament page shows its match type, date and start time, registration fee, prize pool and slots, exactly as ES Trainers published them. Ask me for the list of tournaments, or for the fee, prize pool, slots, registered teams or date of a specific tournament. You can also check the BGMI page: {SITE}bgmi.html",
+    "hinglish": "Har tournament page par match type, date aur start time, registration fee, prize pool aur slots dikhte hain, jaise ES Trainers ne publish kiye hon. Mujhse tournaments ki list, ya kisi tournament ki fee, prize pool, slots, registered teams ya date pooch sakte hain. BGMI page bhi dekh sakte hain: {SITE}bgmi.html",
+    "hi": "हर टूर्नामेंट पेज पर मैच टाइप, तारीख और शुरू होने का समय, रजिस्ट्रेशन फीस, प्राइज पूल और स्लॉट दिखते हैं, जैसा ES Trainers ने प्रकाशित किया हो। आप मुझसे टूर्नामेंट की सूची, या किसी टूर्नामेंट की फीस, प्राइज पूल, स्लॉट, रजिस्टर्ड टीमें या तारीख पूछ सकते हैं। BGMI पेज भी देख सकते हैं: {SITE}bgmi.html",
+    "gu": "દરેક ટુર્નામેન્ટ પેજ પર મેચ ટાઇપ, તારીખ અને શરૂ થવાનો સમય, રજીસ્ટ્રેશન ફી, પ્રાઇઝ પૂલ અને સ્લોટ દેખાય છે, જે ES Trainers એ પ્રકાશિત કર્યા હોય. તમે મને ટુર્નામેન્ટની યાદી, અથવા કોઈ ટુર્નામેન્ટની ફી, પ્રાઇઝ પૂલ, સ્લોટ, રજીસ્ટર્ડ ટીમ કે તારીખ પૂછી શકો છો. BGMI પેજ પણ જુઓ: {SITE}bgmi.html"
+   },
+   "intents": [
+    "TOURNAMENT_INFORMATION"
+   ],
+   "related": [
+    "ENTRY_FEE",
+    "MATCH_TIMINGS",
+    "PRIZE_POOL",
+    "REGISTRATION_DEADLINE"
+   ],
+   "retrieval": true,
+   "liveOnly": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/bgmi.html",
+     "https://estrainers.in/rules.html",
+     "https://estrainers.in/about.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "ORG_PEOPLE",
+   "text": {
+    "en": "The official ES Trainers pages don't name an owner, founder or manager, so I can't say who they are, and I won't guess. The Contact page lists ES Trainers ({EMAIL}) as the primary contact and Salik as a secondary contact: {SITE}contact.html",
+    "hinglish": "ES Trainers ke official pages par kisi owner, founder ya manager ka naam nahi diya gaya hai, isliye main nahi bata sakta aur andaza bhi nahi lagaunga. Contact page par primary contact ES Trainers ({EMAIL}) aur secondary contact Salik ke roop mein listed hain: {SITE}contact.html",
+    "hi": "ES Trainers के आधिकारिक पेजों पर किसी मालिक, संस्थापक या मैनेजर का नाम नहीं दिया गया है, इसलिए मैं नहीं बता सकता और अंदाज़ा भी नहीं लगाऊँगा। Contact पेज पर प्राइमरी कॉन्टैक्ट ES Trainers ({EMAIL}) और सेकेंडरी कॉन्टैक्ट Salik के रूप में लिस्टेड हैं: {SITE}contact.html",
+    "gu": "ES Trainers ના સત્તાવાર પેજ પર કોઈ માલિક, સ્થાપક કે મેનેજરનું નામ આપ્યું નથી, તેથી હું કહી શકતો નથી અને અંદાજ પણ નહીં લગાવું. Contact પેજ પર પ્રાઇમરી કોન્ટેક્ટ ES Trainers ({EMAIL}) અને સેકન્ડરી કોન્ટેક્ટ Salik તરીકે લિસ્ટ કરેલા છે: {SITE}contact.html"
+   },
+   "intents": [
+    "ORG_PEOPLE",
+    "OWNER_INFORMATION",
+    "FOUNDER_INFORMATION",
+    "MANAGERS_INFORMATION"
+   ],
+   "related": [],
+   "retrieval": true,
+   "supportActions": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/contact.html",
+     "https://estrainers.in/about.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "ABOUT_ES_TRAINERS",
+   "text": {
+    "en": "ES Trainers is an esports tournament and community platform focused on BGMI. It organizes competitive BGMI squad tournaments and publishes each tournament's date, start time, entry fee, prize pool (when there is one) and slots in one place. Teams register on the website, and announcements and updates are shared with players in the WhatsApp community and on Instagram. ES Trainers currently organizes BGMI tournaments only.\n\nWebsite: {SITE}",
+    "hinglish": "ES Trainers BGMI par focused ek esports tournament aur community platform hai. Wo BGMI squad tournaments organize karta hai aur har tournament ki date, start time, entry fee, prize pool (agar ho) aur slots ek jagah publish karta hai. Teams website par register karti hain, aur announcements WhatsApp community aur Instagram par share hote hain. ES Trainers abhi sirf BGMI tournaments organize karta hai.\n\nWebsite: {SITE}"
+   },
+   "intents": [
+    "ABOUT_ES_TRAINERS"
+   ],
+   "related": [],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/about.html",
+     "https://estrainers.in/terms.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "ENTRY_FEE",
+   "text": {
+    "en": "Registration fees can differ from one tournament to another. The fee shown on a tournament's page is the fee for that tournament, and the amount charged is set by ES Trainers on the server, not by your browser. If a tournament's fee is changed, payments already completed keep the amount that was paid.",
+    "hinglish": "Registration fee har tournament ke hisaab se alag ho sakti hai. Tournament page par dikhai gayi fee usi tournament ki fee hoti hai, aur charge hone wali amount ES Trainers server par set karta hai, aapka browser nahi. Agar kisi tournament ki fee badli jaye to pehle se ho chuke payments mein wahi amount rehti hai jo pay ki gayi thi."
+   },
+   "liveNote": true,
+   "intents": [
+    "ENTRY_FEE"
+   ],
+   "related": [
+    "TOURNAMENT_INFORMATION",
+    "PAYMENT"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/terms.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "PRIVACY",
+   "text": {
+    "en": "Here is what the ES Trainers Privacy Policy says:\n- **Collected at registration:** team name; for each player name, in-game name, BGMI UID and gender; the leader's email and mobile number; verified Google email (never your Google password); rules acceptance; payment references (Razorpay order and payment ID, amount, refund ID and status); registration records.\n- **Not collected:** card numbers, CVV, UPI PINs or bank passwords. Payment details go into Razorpay Checkout.\n- **Processors:** Google Firebase, Google Apps Script and Gmail, Razorpay, Google Analytics and GitHub Pages. ES Trainers does not sell personal information.\n- **Visible to others:** registration records are not published; player UIDs, phone numbers and emails are not published.\n- **Your choices:** you can ask to see, correct or delete your registration data by emailing {EMAIL} from the leader email, with your team name and tournament. Payment records may have to be kept by law.\n\nFull policy: {SITE}privacy.html",
+    "hinglish": "ES Trainers Privacy Policy ke hisaab se:\n- **Registration par jo liya jaata hai:** team name; har player ka name, in-game name, BGMI UID aur gender; leader ka email aur mobile number; verified Google email (Google password kabhi nahi); rules acceptance; payment references (Razorpay order aur payment ID, amount, refund ID aur status); registration records.\n- **Jo nahi liya jaata:** card number, CVV, UPI PIN ya bank password. Payment details Razorpay Checkout mein jaati hain.\n- **Processors:** Google Firebase, Google Apps Script aur Gmail, Razorpay, Google Analytics aur GitHub Pages. ES Trainers personal information bechta nahi hai.\n- **Dusron ko kya dikhta hai:** registration records publish nahi hote; player UID, phone number aur email publish nahi hote.\n- **Aapke options:** apna registration data dekhne, sudharne ya delete karne ke liye leader email se {EMAIL} par team name aur tournament ke saath email karein. Payment records ko kanoon ke hisaab se rakhna pad sakta hai.\n\nPoori policy: {SITE}privacy.html"
+   },
+   "intents": [
+    "PRIVACY"
+   ],
+   "related": [
+    "CONTACT_SUPPORT"
+   ],
+   "retrieval": true,
+   "supportActions": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/privacy.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  },
+  {
+   "id": "FAIR_PLAY",
+   "text": {
+    "en": "The Fair Play Policy does not allow:\n- Hacks or cheats, and exploiting game bugs\n- Unfair teaming and match manipulation\n- Abusive behaviour\n- Fake player information or a player who is not on the registration\n- Sharing the room ID or password outside the registered team\n- Fake or duplicate registrations\n\nReports: email {EMAIL} soon after the match with your team name, tournament, the match and evidence (screenshots or recordings). The organizers review the evidence and reply to the leader email. Outcomes range from a warning or point deductions to disqualification and loss of prizes; a disqualified team is not refunded its registration fee. ES Trainers does not claim to run an automated anti-cheat system.\n\nFull policy: {SITE}fair-play.html",
+    "hinglish": "Fair Play Policy mein ye allowed nahi hai:\n- Hack ya cheats, aur game bugs ka exploit\n- Unfair teaming aur match manipulation\n- Abusive behaviour\n- Fake player information ya aisa player jo registration mein nahi hai\n- Room ID ya password registered team ke bahar share karna\n- Fake ya duplicate registrations\n\nReport karne ke liye match ke jaldi baad {EMAIL} par team name, tournament, match aur evidence (screenshots ya recordings) ke saath email karein. Organizers evidence review karke leader email par jawab dete hain. Outcome warning ya point deduction se lekar disqualification aur prizes khone tak ho sakta hai; disqualified team ki registration fee refund nahi hoti. ES Trainers automated anti-cheat system chalane ka daava nahi karta.\n\nPoori policy: {SITE}fair-play.html"
+   },
+   "intents": [
+    "FAIR_PLAY"
+   ],
+   "related": [
+    "DISQUALIFICATION",
+    "TOURNAMENT_RESULTS"
+   ],
+   "retrieval": true,
+   "verification": {
+    "status": "matches-official-pages",
+    "sources": [
+     "https://estrainers.in/fair-play.html"
+    ],
+    "checked": "2026-11-26"
+   }
+  }
+ ],
+ "templates": {
+  "ASK_TOURNAMENT_TEAM": {
+   "vars": "TEAM",
+   "en": "Which ES Trainers tournament should I check {TEAM}'s registration in?",
+   "hinglish": "Aap kis ES Trainers tournament mein {TEAM} ki registration check karna chahte hain?",
+   "hi": "आप किस ES Trainers टूर्नामेंट में {TEAM} की रजिस्ट्रेशन चेक करना चाहते हैं?",
+   "gu": "તમે કયા ES Trainers ટુર્નામેન્ટમાં {TEAM} નું રજીસ્ટ્રેશન ચેક કરવા માંગો છો?"
+  },
+  "ASK_TOURNAMENT_EMAIL": {
+   "vars": "TEAM",
+   "en": "Which tournament do you want to see {TEAM}'s contact email for?",
+   "hinglish": "Aap kis tournament mein {TEAM} ka contact email dekhna chahte hain?",
+   "hi": "आप किस टूर्नामेंट में {TEAM} का कॉन्टैक्ट ईमेल देखना चाहते हैं?",
+   "gu": "તમે કયા ટુર્નામેન્ટમાં {TEAM} નો કોન્ટેક્ટ ઈમેલ જોવા માંગો છો?"
+  },
+  "ASK_TOURNAMENT_FACT": {
+   "vars": "",
+   "en": "Which tournament do you mean?",
+   "hinglish": "Aap kis tournament ke baare mein pooch rahe hain?",
+   "hi": "आप किस टूर्नामेंट के बारे में पूछ रहे हैं?",
+   "gu": "તમે કયા ટુર્નામેન્ટ વિશે પૂછી રહ્યા છો?"
+  },
+  "CHOOSE_TOURNAMENT": {
+   "vars": "",
+   "en": "More than one tournament matches that. Which one do you mean?",
+   "hinglish": "Kai tournaments is naam se match karte hain. Aap kaun sa tournament keh rahe hain?",
+   "hi": "कई टूर्नामेंट इस नाम से मेल खाते हैं। आप कौन-सा टूर्नामेंट कह रहे हैं?",
+   "gu": "ઘણા ટુર્નામેન્ટ આ નામ સાથે મેળ ખાય છે. તમે કયો ટુર્નામેન્ટ કહો છો?"
+  },
+  "TOURNAMENT_NOT_FOUND": {
+   "vars": "",
+   "en": "I couldn't find a tournament with that name. These are the tournaments I can see:",
+   "hinglish": "Mujhe is naam ka tournament nahi mila. Ye tournaments main dekh sakta hoon:",
+   "hi": "मुझे इस नाम का टूर्नामेंट नहीं मिला। ये टूर्नामेंट मैं देख सकता हूँ:",
+   "gu": "મને આ નામનો ટુર્નામેન્ટ મળ્યો નથી. આ ટુર્નામેન્ટ હું જોઈ શકું છું:"
+  },
+  "NO_TOURNAMENTS": {
+   "vars": "",
+   "en": "No tournaments are listed right now.",
+   "hinglish": "Abhi koi tournament listed nahi hai.",
+   "hi": "अभी कोई टूर्नामेंट लिस्टेड नहीं है।",
+   "gu": "હાલમાં કોઈ ટુર્નામેન્ટ લિસ્ટેડ નથી."
+  },
+  "ASK_TEAM": {
+   "vars": "",
+   "en": "Which team name should I check?",
+   "hinglish": "Kaunsi team ka naam check karun?",
+   "hi": "किस टीम का नाम चेक करूँ?",
+   "gu": "કઈ ટીમનું નામ ચેક કરું?"
+  },
+  "TEAM_INVALID": {
+   "vars": "",
+   "en": "Team names have 3 to 30 characters. Please type the exact team name.",
+   "hinglish": "Team name 3 se 30 characters ka hota hai. Kripya exact team name likhein.",
+   "hi": "टीम का नाम 3 से 30 अक्षरों का होता है। कृपया सही टीम नाम लिखें।",
+   "gu": "ટીમનું નામ 3 થી 30 અક્ષરોનું હોય છે. કૃપા કરીને ચોક્કસ ટીમ નામ લખો."
+  },
+  "CHECKING": {
+   "vars": "TEAM TOURNAMENT",
+   "en": "I'm checking {TEAM}'s registration in {TOURNAMENT}.",
+   "hinglish": "Main {TEAM} ki registration {TOURNAMENT} mein check karta hoon.",
+   "hi": "मैं {TOURNAMENT} में {TEAM} की रजिस्ट्रेशन चेक करता हूँ।",
+   "gu": "હું {TOURNAMENT} માં {TEAM} નું રજીસ્ટ્રેશન ચેક કરું છું."
+  },
+  "REG_YES": {
+   "vars": "TEAM TOURNAMENT",
+   "en": "Yes, {TEAM} is registered in {TOURNAMENT}.",
+   "hinglish": "Haan, {TEAM} {TOURNAMENT} mein registered hai.",
+   "hi": "हाँ, {TEAM} {TOURNAMENT} में रजिस्टर्ड है।",
+   "gu": "હા, {TEAM} {TOURNAMENT} માં રજીસ્ટર્ડ છે."
+  },
+  "REG_NO": {
+   "vars": "TEAM TOURNAMENT",
+   "en": "{TEAM} is not registered in {TOURNAMENT}.",
+   "hinglish": "{TEAM} {TOURNAMENT} mein registered nahi hai.",
+   "hi": "{TEAM} {TOURNAMENT} में रजिस्टर्ड नहीं है।",
+   "gu": "{TEAM} {TOURNAMENT} માં રજીસ્ટર્ડ નથી."
+  },
+  "DATA_UNAVAILABLE": {
+   "vars": "",
+   "en": "I can't read the live tournament data right now, so I won't guess. Please check {SITE}bgmi.html or try again shortly.",
+   "hinglish": "Main abhi live tournament data nahi padh sakta, isliye andaza nahi lagaunga. Kripya {SITE}bgmi.html dekhein ya thodi der mein try karein.",
+   "hi": "मैं अभी लाइव टूर्नामेंट डेटा नहीं पढ़ सकता, इसलिए अंदाज़ा नहीं लगाऊँगा। कृपया {SITE}bgmi.html देखें या थोड़ी देर में कोशिश करें।",
+   "gu": "હું હાલમાં લાઇવ ટુર્નામેન્ટ ડેટા વાંચી શકતો નથી, તેથી અંદાજ નહીં લગાવું. કૃપા કરીને {SITE}bgmi.html જુઓ અથવા થોડી વારમાં પ્રયત્ન કરો."
+  },
+  "EMAIL_PUBLIC": {
+   "vars": "TEAM TOURNAMENT PUBLIC_EMAIL",
+   "en": "{TEAM}'s approved public contact email for {TOURNAMENT} is {PUBLIC_EMAIL}.",
+   "hinglish": "{TOURNAMENT} ke liye {TEAM} ka approved public contact email {PUBLIC_EMAIL} hai.",
+   "hi": "{TOURNAMENT} के लिए {TEAM} का अनुमोदित सार्वजनिक कॉन्टैक्ट ईमेल {PUBLIC_EMAIL} है।",
+   "gu": "{TOURNAMENT} માટે {TEAM} નો મંજૂર કરેલો જાહેર કોન્ટેક્ટ ઈમેલ {PUBLIC_EMAIL} છે."
+  },
+  "EMAIL_UNAVAILABLE": {
+   "vars": "TEAM",
+   "en": "{TEAM}'s contact email isn't available for public sharing. You can contact ES Trainers support: {EMAIL}",
+   "hinglish": "{TEAM} ka contact email public sharing ke liye available nahi hai. Aap ES Trainers support se contact kar sakte hain: {EMAIL}",
+   "hi": "{TEAM} का कॉन्टैक्ट ईमेल सार्वजनिक रूप से साझा करने के लिए उपलब्ध नहीं है। आप ES Trainers सपोर्ट से संपर्क कर सकते हैं: {EMAIL}",
+   "gu": "{TEAM} નો કોન્ટેક્ટ ઈમેલ જાહેર રીતે શેર કરવા માટે ઉપલબ્ધ નથી. તમે ES Trainers સપોર્ટનો સંપર્ક કરી શકો છો: {EMAIL}"
+  },
+  "LIST_HEADER": {
+   "vars": "",
+   "en": "Tournaments I can see right now:",
+   "hinglish": "Abhi ye tournaments main dekh sakta hoon:",
+   "hi": "अभी ये टूर्नामेंट मैं देख सकता हूँ:",
+   "gu": "અત્યારે આ ટુર્નામેન્ટ હું જોઈ શકું છું:"
+  },
+  "LIST_LINE": {
+   "vars": "TOURNAMENT DATE STATE FEE",
+   "en": "- **{TOURNAMENT}**: starts {DATE}. Registration: {STATE}. Entry fee: {FEE}.",
+   "hinglish": "- **{TOURNAMENT}**: {DATE} ko start. Registration: {STATE}. Entry fee: {FEE}.",
+   "hi": "- **{TOURNAMENT}**: {DATE} को शुरू। रजिस्ट्रेशन: {STATE}। एंट्री फीस: {FEE}।",
+   "gu": "- **{TOURNAMENT}**: {DATE} એ શરૂ. રજીસ્ટ્રેશન: {STATE}. એન્ટ્રી ફી: {FEE}."
+  },
+  "STATE_OPEN": {
+   "vars": "DEADLINE",
+   "en": "open until {DEADLINE}",
+   "hinglish": "{DEADLINE} tak open",
+   "hi": "{DEADLINE} तक खुला",
+   "gu": "{DEADLINE} સુધી ખુલ્લું"
+  },
+  "STATE_CLOSED_DEADLINE": {
+   "vars": "",
+   "en": "closed (the 48-hour deadline has passed)",
+   "hinglish": "closed (48 ghante wali deadline nikal chuki hai)",
+   "hi": "बंद (48 घंटे की डेडलाइन निकल चुकी है)",
+   "gu": "બંધ (48 કલાકની ડેડલાઇન પૂરી થઈ ગઈ છે)"
+  },
+  "STATE_CLOSED_FULL": {
+   "vars": "",
+   "en": "closed (all slots are filled)",
+   "hinglish": "closed (saare slots bhar chuke hain)",
+   "hi": "बंद (सभी स्लॉट भर चुके हैं)",
+   "gu": "બંધ (બધા સ્લોટ ભરાઈ ગયા છે)"
+  },
+  "STATE_CLOSED_STATUS": {
+   "vars": "STATUS",
+   "en": "not open (tournament status: {STATUS})",
+   "hinglish": "open nahi hai (tournament status: {STATUS})",
+   "hi": "खुला नहीं है (टूर्नामेंट स्टेटस: {STATUS})",
+   "gu": "ખુલ્લું નથી (ટુર્નામેન્ટ સ્ટેટસ: {STATUS})"
+  },
+  "STATE_CLOSED_DISABLED": {
+   "vars": "",
+   "en": "closed (registration is switched off)",
+   "hinglish": "closed (registration band kiya gaya hai)",
+   "hi": "बंद (रजिस्ट्रेशन बंद किया गया है)",
+   "gu": "બંધ (રજીસ્ટ્રેશન બંધ કરવામાં આવ્યું છે)"
+  },
+  "STATE_UNAVAILABLE": {
+   "vars": "",
+   "en": "can't be confirmed (the tournament setup is incomplete or inconsistent, please ask ES Trainers support)",
+   "hinglish": "confirm nahi ho sakta (tournament ka setup adhoora ya inconsistent hai, kripya ES Trainers support se poochein)",
+   "hi": "पुष्टि नहीं हो सकती (टूर्नामेंट का सेटअप अधूरा या असंगत है, कृपया ES Trainers सपोर्ट से पूछें)",
+   "gu": "પુષ્ટિ થઈ શકતી નથી (ટુર્નામેન્ટનું સેટઅપ અધૂરું અથવા અસંગત છે, કૃપા કરીને ES Trainers સપોર્ટને પૂછો)"
+  },
+  "NOT_PUBLISHED": {
+   "vars": "",
+   "en": "not published",
+   "hinglish": "publish nahi hua",
+   "hi": "प्रकाशित नहीं",
+   "gu": "પ્રકાશિત નથી"
+  },
+  "NEEDS_CONFIRMATION": {
+   "vars": "",
+   "en": "needs confirmation",
+   "hinglish": "confirmation chahiye",
+   "hi": "पुष्टि चाहिए",
+   "gu": "પુષ્ટિ જોઈએ"
+  },
+  "FEE_ANS": {
+   "vars": "TOURNAMENT FEE",
+   "en": "Entry fee for {TOURNAMENT}: {FEE}.",
+   "hinglish": "{TOURNAMENT} ki entry fee: {FEE}.",
+   "hi": "{TOURNAMENT} की एंट्री फीस: {FEE}।",
+   "gu": "{TOURNAMENT} ની એન્ટ્રી ફી: {FEE}."
+  },
+  "PRIZE_ANS": {
+   "vars": "TOURNAMENT PRIZE",
+   "en": "Prize pool for {TOURNAMENT}: {PRIZE}.",
+   "hinglish": "{TOURNAMENT} ka prize pool: {PRIZE}.",
+   "hi": "{TOURNAMENT} का प्राइज़ पूल: {PRIZE}।",
+   "gu": "{TOURNAMENT} નો પ્રાઇઝ પૂલ: {PRIZE}."
+  },
+  "SLOTS_ANS": {
+   "vars": "TOURNAMENT REG MAX LEFT",
+   "en": "{TOURNAMENT}: {REG} of {MAX} teams registered, {LEFT} slots left.",
+   "hinglish": "{TOURNAMENT}: {MAX} mein se {REG} teams registered hain, {LEFT} slots bache hain.",
+   "hi": "{TOURNAMENT}: {MAX} में से {REG} टीमें रजिस्टर्ड हैं, {LEFT} स्लॉट बचे हैं।",
+   "gu": "{TOURNAMENT}: {MAX} માંથી {REG} ટીમ રજીસ્ટર્ડ છે, {LEFT} સ્લોટ બાકી છે."
+  },
+  "SLOTS_NA": {
+   "vars": "TOURNAMENT",
+   "en": "I can't give the slot count for {TOURNAMENT} because its team numbers are missing or inconsistent. Please check the BGMI page or ask support.",
+   "hinglish": "{TOURNAMENT} ke slots main nahi bata sakta kyunki uske team numbers missing ya inconsistent hain. Kripya BGMI page dekhein ya support se poochein.",
+   "hi": "{TOURNAMENT} के स्लॉट मैं नहीं बता सकता क्योंकि उसके टीम नंबर गायब या असंगत हैं। कृपया BGMI पेज देखें या सपोर्ट से पूछें।",
+   "gu": "{TOURNAMENT} ના સ્લોટ હું કહી શકતો નથી કારણ કે તેના ટીમ નંબર ખૂટે છે અથવા અસંગત છે. કૃપા કરીને BGMI પેજ જુઓ અથવા સપોર્ટને પૂછો."
+  },
+  "DATE_ANS": {
+   "vars": "TOURNAMENT DATE",
+   "en": "{TOURNAMENT} starts on {DATE}.",
+   "hinglish": "{TOURNAMENT} {DATE} ko start hota hai.",
+   "hi": "{TOURNAMENT} {DATE} को शुरू होता है।",
+   "gu": "{TOURNAMENT} {DATE} એ શરૂ થાય છે."
+  },
+  "DATE_NA": {
+   "vars": "TOURNAMENT",
+   "en": "The start time of {TOURNAMENT} isn't published in a form I can rely on, so I won't guess. Please check the BGMI page.",
+   "hinglish": "{TOURNAMENT} ka start time aise form mein publish nahi hai jis par main bharosa kar sakoon, isliye andaza nahi lagaunga. Kripya BGMI page dekhein.",
+   "hi": "{TOURNAMENT} का शुरू होने का समय ऐसे रूप में प्रकाशित नहीं है जिस पर मैं भरोसा कर सकूँ, इसलिए अंदाज़ा नहीं लगाऊँगा। कृपया BGMI पेज देखें।",
+   "gu": "{TOURNAMENT} નો શરૂ થવાનો સમય એવી રીતે પ્રકાશિત નથી કે હું તેના પર ભરોસો કરી શકું, તેથી અંદાજ નહીં લગાવું. કૃપા કરીને BGMI પેજ જુઓ."
+  },
+  "REGSTATE_ANS": {
+   "vars": "TOURNAMENT STATE",
+   "en": "Registration for {TOURNAMENT} is {STATE}.",
+   "hinglish": "{TOURNAMENT} ki registration {STATE}.",
+   "hi": "{TOURNAMENT} की रजिस्ट्रेशन {STATE}।",
+   "gu": "{TOURNAMENT} નું રજીસ્ટ્રેશન {STATE}."
+  },
+  "RULES_ANS": {
+   "vars": "TOURNAMENT RULES",
+   "en": "Rules published for {TOURNAMENT}:\n{RULES}\n\nGeneral rules: {SITE}rules.html",
+   "hinglish": "{TOURNAMENT} ke liye publish hue rules:\n{RULES}\n\nGeneral rules: {SITE}rules.html",
+   "hi": "{TOURNAMENT} के लिए प्रकाशित नियम:\n{RULES}\n\nसामान्य नियम: {SITE}rules.html",
+   "gu": "{TOURNAMENT} માટે પ્રકાશિત નિયમો:\n{RULES}\n\nસામાન્ય નિયમો: {SITE}rules.html"
+  },
+  "RULES_NA": {
+   "vars": "TOURNAMENT",
+   "en": "No rules text is published for {TOURNAMENT} yet. General rules: {SITE}rules.html",
+   "hinglish": "{TOURNAMENT} ke liye abhi rules text publish nahi hua. General rules: {SITE}rules.html",
+   "hi": "{TOURNAMENT} के लिए अभी नियम प्रकाशित नहीं हुए। सामान्य नियम: {SITE}rules.html",
+   "gu": "{TOURNAMENT} માટે હજી નિયમો પ્રકાશિત થયા નથી. સામાન્ય નિયમો: {SITE}rules.html"
+  },
+  "NEXT_TOURNAMENT_NONE": {
+   "vars": "",
+   "en": "I can't see an upcoming tournament right now.",
+   "hinglish": "Abhi mujhe koi upcoming tournament nahi dikh raha.",
+   "hi": "अभी मुझे कोई आने वाला टूर्नामेंट नहीं दिख रहा।",
+   "gu": "હાલમાં મને કોઈ આવનારો ટુર્નામેન્ટ દેખાતો નથી."
+  },
+  "TEAMS_COUNT_ONE": {
+   "vars": "TOURNAMENT REG",
+   "en": "{TOURNAMENT} has {REG} team registered.",
+   "hinglish": "{TOURNAMENT} mein {REG} team registered hai.",
+   "hi": "{TOURNAMENT} में {REG} टीम रजिस्टर्ड है।",
+   "gu": "{TOURNAMENT} માં {REG} ટીમ રજીસ્ટર્ડ છે."
+  },
+  "TEAMS_COUNT_MANY": {
+   "vars": "TOURNAMENT REG",
+   "en": "{TOURNAMENT} has {REG} teams registered.",
+   "hinglish": "{TOURNAMENT} mein {REG} teams registered hain.",
+   "hi": "{TOURNAMENT} में {REG} टीमें रजिस्टर्ड हैं।",
+   "gu": "{TOURNAMENT} માં {REG} ટીમ રજીસ્ટર્ડ છે."
+  },
+  "TEAMS_TAIL_CLOSED": {
+   "vars": "MAX LEFT",
+   "en": "Total capacity is {MAX} teams, {LEFT} slots are unfilled, but registration is currently closed.",
+   "hinglish": "Total capacity {MAX} teams hai, {LEFT} slots unfilled hain, lekin registration currently closed hai.",
+   "hi": "कुल क्षमता {MAX} टीमों की है, {LEFT} स्लॉट खाली हैं, लेकिन रजिस्ट्रेशन अभी बंद है।",
+   "gu": "કુલ ક્ષમતા {MAX} ટીમની છે, {LEFT} સ્લોટ ખાલી છે, પરંતુ રજીસ્ટ્રેશન હાલમાં બંધ છે."
+  },
+  "TEAMS_TAIL_OPEN": {
+   "vars": "MAX LEFT DEADLINE",
+   "en": "Total capacity is {MAX} teams, {LEFT} slots are unfilled, and registration is open until {DEADLINE}.",
+   "hinglish": "Total capacity {MAX} teams hai, {LEFT} slots unfilled hain, aur registration {DEADLINE} tak open hai.",
+   "hi": "कुल क्षमता {MAX} टीमों की है, {LEFT} स्लॉट खाली हैं, और रजिस्ट्रेशन {DEADLINE} तक खुला है।",
+   "gu": "કુલ ક્ષમતા {MAX} ટીમની છે, {LEFT} સ્લોટ ખાલી છે, અને રજીસ્ટ્રેશન {DEADLINE} સુધી ખુલ્લું છે."
+  },
+  "TEAMS_TAIL_FULL": {
+   "vars": "MAX",
+   "en": "Total capacity is {MAX} teams and all slots are filled, so registration is closed.",
+   "hinglish": "Total capacity {MAX} teams hai aur saare slots bhar chuke hain, isliye registration closed hai.",
+   "hi": "कुल क्षमता {MAX} टीमों की है और सभी स्लॉट भर चुके हैं, इसलिए रजिस्ट्रेशन बंद है।",
+   "gu": "કુલ ક્ષમતા {MAX} ટીમની છે અને બધા સ્લોટ ભરાઈ ગયા છે, તેથી રજીસ્ટ્રેશન બંધ છે."
+  },
+  "TEAMS_TAIL_UNKNOWN": {
+   "vars": "MAX LEFT",
+   "en": "Total capacity is {MAX} teams, {LEFT} slots are unfilled, but I can't confirm whether registration is open (the tournament setup is incomplete).",
+   "hinglish": "Total capacity {MAX} teams hai, {LEFT} slots unfilled hain, lekin registration open hai ya nahi ye main confirm nahi kar sakta (tournament ka setup adhoora hai).",
+   "hi": "कुल क्षमता {MAX} टीमों की है, {LEFT} स्लॉट खाली हैं, लेकिन मैं पुष्टि नहीं कर सकता कि रजिस्ट्रेशन खुला है या नहीं (टूर्नामेंट का सेटअप अधूरा है)।",
+   "gu": "કુલ ક્ષમતા {MAX} ટીમની છે, {LEFT} સ્લોટ ખાલી છે, પરંતુ રજીસ્ટ્રેશન ખુલ્લું છે કે નહીં તેની હું પુષ્ટિ કરી શકતો નથી (ટુર્નામેન્ટનું સેટઅપ અધૂરું છે)."
+  },
+  "LIST_HEADER_COUNT": {
+   "vars": "N",
+   "en": "I can see {N} tournaments right now:",
+   "hinglish": "Abhi mujhe {N} tournaments dikh rahe hain:",
+   "hi": "अभी मुझे {N} टूर्नामेंट दिख रहे हैं:",
+   "gu": "અત્યારે મને {N} ટુર્નામેન્ટ દેખાય છે:"
+  },
+  "REG_CANNOT_CONFIRM": {
+   "vars": "TEAM",
+   "en": "I can't confirm {TEAM}'s registration right now. Please try again later or contact ES Trainers support.",
+   "hinglish": "Main abhi {TEAM} ki registration confirm nahi kar sakta. Kripya baad mein try karein ya ES Trainers support se sampark karein.",
+   "hi": "मैं अभी {TEAM} की रजिस्ट्रेशन की पुष्टि नहीं कर सकता। कृपया बाद में कोशिश करें या ES Trainers सपोर्ट से संपर्क करें।",
+   "gu": "હું હાલમાં {TEAM} ના રજીસ્ટ્રેશનની પુષ્ટિ કરી શકતો નથી. કૃપા કરીને પછી પ્રયત્ન કરો અથવા ES Trainers સપોર્ટનો સંપર્ક કરો."
+  },
+  "TEAM_LOOKUP_LIMIT": {
+   "vars": "",
+   "en": "To protect players' privacy I can check only a few teams per chat. Please try again later or contact ES Trainers support.",
+   "hinglish": "Players ki privacy ke liye main ek chat mein sirf kuch hi teams check kar sakta hoon. Kripya baad mein try karein ya ES Trainers support se sampark karein.",
+   "hi": "खिलाड़ियों की प्राइवेसी के लिए मैं एक चैट में केवल कुछ ही टीमें चेक कर सकता हूँ। कृपया बाद में कोशिश करें या ES Trainers सपोर्ट से संपर्क करें।",
+   "gu": "ખેલાડીઓની પ્રાઇવસી માટે હું એક ચેટમાં માત્ર થોડી જ ટીમ ચેક કરી શકું છું. કૃપા કરીને પછી પ્રયત્ન કરો અથવા ES Trainers સપોર્ટનો સંપર્ક કરો."
+  }
+ }
+}
